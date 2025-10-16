@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Image generator</title>
+    </head>
+    <body>
+        <h1>Generate an image with a prompt</h1>
+        <form method="POST">
+            <input input="text" name="prompt" placeholder="Enter your prompt..." required>
+            <button type="submit">Generate</button>
+        </form>
+        {% if image_url %}
+            <h2>Generated image:</h2>
+            <img src="{{image_url}}" alt="Generated image" />
+        {% endif %}
+    </body>
+</html>
